@@ -36,4 +36,4 @@ Building useful things and learning in public.
 
 <a href="https://github.com/twisted-hell-7">GitHub</a>
 
-<p align="center"><sub>twisted-hell-7 · <a href="https://www.gitskins.com/readme-generator?template=community-akshay-kumar-k-887g">Akshay Kumar k</a> template by <a href="https://www.gitskins.com/creators/Akshayk4284">@Akshayk4284</a> · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+<p align="center"><sub>twisted-hell-7 </p>
